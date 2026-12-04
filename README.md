@@ -4,7 +4,7 @@
 
 Software Pricing Partners (SPP) helps software companies design and operate the architecture behind their pricing — licensing, packaging, and pricing decisions made continuously rather than as one-off projects. SPP runs [LevelSetter](<https://softwarepricing.com/levelsetter/>), the platform that monitors and refines pricing models against real transaction data, and serves software exec teams from growth-stage SaaS through enterprise.
 
-Privately held since 1982. Headquartered in Cornelius, NC.
+Privately held since 1984. Headquartered in Cornelius, NC.
 
 ## Links
 
